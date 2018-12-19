@@ -3,4 +3,4 @@
 * Erlang
 * Javascript
 ## DBMS
-* MySQL
+* SQLite
